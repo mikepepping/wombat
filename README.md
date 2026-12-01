@@ -1,7 +1,7 @@
 # Wombat - WIP
 
 Wombat is a "proving" project for me. While I have built many chatbots and agentic systems, this project is to
-combat my imposter syndrome by doing.
+combat my imposter syndrome by doing. It is a Toy Agent/Harness/Current Buzzword and not designed for serious use.
 
 ## Expectations
 
