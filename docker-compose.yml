@@ -11,7 +11,7 @@ services:
     tty: true
     network_mode: host
     user: "${UID}:${GID}"
-  harness:
+  agent:
     image: ruby:latest
     volumes:
       - .:/app:z

@@ -29,13 +29,26 @@ In this instance I dont want to offload the experience.
 
 ## Getting Started
 
-Currently the project assumes you are running ollama locally.
-I intend to update the compose file soon to have ollama run as a service.
-In the meantime ensure ollama is accessible on port 11434 at localhost.
+### Provider Settings
 
-To run the harness, run
+The project currently assumes you will be interacting with a provider that supports an OpenAI compatable API.
+
+Configuration is through the following Environment Variables, none of which are optional.
+
+```ini
+WOMBAT_OPENAI_API_KEY=<you service providers api key>
+WOMBAT_MODEL=<the name of the model you wish to use>
+WOMBAT_OPENAI_ENDPOINT=<the url to your hosts OpenAi compatable endpoint>
+```
+
+
+To run the agent, run
+```
+ruby main.rb
+```
+OR
 ```bash
-docker-compose run harness
+docker-compose run agent
 ```
 
 Note: I personally use podman so all compose features are currently podman compatible.
